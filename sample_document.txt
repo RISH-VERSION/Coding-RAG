@@ -1,0 +1,16 @@
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed.
+It focuses on developing computer programs that can access data and use it to learn for themselves.
+
+Deep learning is a type of machine learning that uses neural networks with many layers.
+These networks can learn complex patterns from large amounts of data.
+Deep learning has been very successful in image recognition, speech recognition, and natural language processing.
+
+Natural language processing (NLP) is a field of AI that gives machines the ability to read, understand, and derive meaning from human languages.
+NLP is used in chatbots, translation services, sentiment analysis, and text summarization.
+
+Python is the most popular programming language for machine learning and data science.
+Libraries like NumPy, Pandas, Scikit-learn, TensorFlow, and PyTorch are widely used.
+
+A vector database stores data as high-dimensional vectors and allows fast similarity search.
+RAG stands for Retrieval Augmented Generation. It combines retrieval of relevant documents with text generation using LLMs.
+FastEmbed is a lightweight library for generating text embeddings quickly and efficiently.
